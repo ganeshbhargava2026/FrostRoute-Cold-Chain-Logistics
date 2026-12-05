@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FrostRoute Cold Chain Logistics</title>
+<meta name="description" content="Temperature-controlled transport and live shipment tracking for medicines, vaccines and food.">
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><img src="images/logo.svg" alt="FrostRoute logo" width="36" height="36"><span>FrostRoute</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#dashboard">Dashboard</a><a href="#track">Track order</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <img src="images/logo.svg" alt="" class="hero-logo" width="84" height="84">
+  <h1>FrostRoute Cold Chain Logistics</h1>
+  <p class="lead">Our purpose: make sure medicines, vaccines and fresh food reach people at the right temperature, every time.</p>
+  <p>We move temperature-sensitive goods in refrigerated vehicles and tell you the exact temperature and location of your shipment while it travels.</p>
+  <div class="actions">
+    <a class="btn" href="#track">Get Started</a>
+    <a class="btn ghost" href="#services">See our services</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About the business</h2>
+  <div class="grid two">
+    <div><h3>What we do</h3><p>FrostRoute runs a fleet of refrigerated trucks and vans. We collect, store and deliver goods that spoil or lose effect if they get too warm or too cold, and we log the temperature all the way.</p></div>
+    <div><h3>Who we serve</h3><p>Pharmacies, hospitals, vaccine distributors, dairy and ice-cream makers, seafood exporters and restaurant chains.</p></div>
+    <div><h3>Service area</h3><p>Gujarat and Maharashtra, with daily routes between Ahmedabad, Surat, Vadodara, Mumbai and Pune.</p></div>
+    <div><h3>Our promise</h3><p>Customers do not have to hope their goods stayed cold. They can check the order ID and see the temperature record, so nothing is lost without a warning.</p></div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Services and prices</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Service</th><th>Description</th><th>Temperature</th><th>Price</th></tr></thead>
+    <tbody>
+      <tr><td>Chilled Delivery</td><td>Same-city delivery of dairy, produce and medicines</td><td>2°C to 8°C</td><td>₹350</td></tr>
+      <tr><td>Frozen Delivery</td><td>Same-city delivery of ice cream, meat and seafood</td><td>-18°C or lower</td><td>₹600</td></tr>
+      <tr><td>Vaccine Express</td><td>Priority delivery with a signed temperature report</td><td>2°C to 8°C</td><td>₹900</td></tr>
+      <tr><td>Intercity Reefer Trip</td><td>Full refrigerated truck between cities</td><td>Set by customer</td><td>₹12,000</td></tr>
+      <tr><td>Cold Storage</td><td>Per pallet, per day, at our Ahmedabad warehouse</td><td>Chilled or frozen</td><td>₹120</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="link-row">Need a quote for one of these? <a href="#contact">Send an enquiry</a>. Food businesses should also check the <a href="https://www.fssai.gov.in" target="_blank" rel="noopener">FSSAI food safety rules</a> that apply to cold storage and transport.</p>
+</section>
+
+<section id="dashboard">
+  <h2>Operations dashboard</h2>
+  <p class="sub">What the manager needs to know right now: are shipments arriving, on time, and cold enough?</p>
+  <div class="kpis">
+    <div class="kpi"><span>Total shipments</span><b>1,250</b></div>
+    <div class="kpi"><span>Delivered</span><b>1,080</b></div>
+    <div class="kpi"><span>In transit</span><b>120</b></div>
+    <div class="kpi warn"><span>Delayed</span><b>50</b></div>
+    <div class="kpi"><span>On-time delivery</span><b>86.4%</b></div>
+    <div class="kpi warn"><span>Temperature alerts</span><b>18</b></div>
+    <div class="kpi"><span>Reefer vehicles available</span><b>14 of 20</b></div>
+    <div class="kpi"><span>Customer satisfaction</span><b>4.3 / 5</b></div>
+  </div>
+  <div class="chart-box">
+    <h3>Shipments per month, delivered vs delayed</h3>
+    <div id="chart" role="img" aria-label="Bar chart of delivered and delayed shipments per month"></div>
+    <p class="legend"><i class="sw ok"></i>Delivered <i class="sw late"></i>Delayed</p>
+  </div>
+  <p class="link-row">A customer called about a late shipment? <a href="#track">Open order tracking</a> and check it by order ID. Road rules for refrigerated vehicles are published by the <a href="https://morth.nic.in" target="_blank" rel="noopener">Ministry of Road Transport and Highways</a>.</p>
+</section>
+
+<section id="track">
+  <h2>Track your order</h2>
+  <p class="sub">Enter your order ID. Try TRK1025, TRK1021 or TRK1030.</p>
+  <form id="trackForm" class="track-form" autocomplete="off">
+    <label for="orderId">Order ID</label>
+    <input id="orderId" type="text" placeholder="e.g. TRK1025" required>
+    <button class="btn" type="submit">Track order</button>
+  </form>
+  <div id="result" aria-live="polite"></div>
+</section>
+
+<section id="contact">
+  <h2>Contact and enquiry</h2>
+  <div class="grid two">
+    <div>
+      <p><b>Email:</b> <a href="mailto:hello@frostroute.example">hello@frostroute.example</a></p>
+      <p><b>Phone:</b> <a href="tel:+919000000000">+91 90000 00000</a></p>
+      <p><b>Location:</b> FrostRoute Cold Hub, SG Highway, Ahmedabad, Gujarat</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=SG+Highway+Ahmedabad+Gujarat" target="_blank" rel="noopener">Open our location in Google Maps</a></p>
+      <p><a href="https://nccd.gov.in" target="_blank" rel="noopener">National Centre for Cold-chain Development</a>, our industry body for standards.</p>
+    </div>
+    <div>
+      <h3>Request a quote</h3>
+      <p>Tell us what you ship, the temperature needed and the route. We reply within one working day.</p>
+      <a class="btn" id="enquiryBtn" href="mailto:hello@frostroute.example?subject=Quote%20enquiry%20-%20FrostRoute&body=Name%3A%0ACompany%3A%0AGoods%20type%3A%0ATemperature%20needed%3A%0APickup%20and%20drop%20city%3A">Send enquiry by email</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>FrostRoute Cold Chain Logistics is a fictional company created for a class exercise.</p>
+  <p><a href="#home">Back to top</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
